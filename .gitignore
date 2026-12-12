@@ -18,3 +18,7 @@ vendor
 .env
 .env.local
 .env.*.local
+
+# Python bytecode from bin/ helper scripts
+__pycache__/
+*.pyc
