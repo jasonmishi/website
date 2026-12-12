@@ -10,5 +10,6 @@ started: 2026-10-01
 finished: 2026-10-15
 date: 2026-10-15
 released: 1599
+stars: 5
 status: Finished
 ---
