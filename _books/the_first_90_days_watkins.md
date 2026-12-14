@@ -7,8 +7,9 @@ isbn: 9781422188613
 categories: non-fiction leadership management career
 tags: non-fiction
 started: 2026-12-11
-date: 2026-12-11
+finished: 2026-12-14
+date: 2026-12-14
 released: 2013
 stars: 4
-status: Reading
+status: Finished
 ---
