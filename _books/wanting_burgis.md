@@ -10,9 +10,6 @@ started: 2026-12-22
 finished: 2026-12-27
 date: 2026-12-27
 released: 2021
-# Original rating: 3.5/10, converted to the bookshelf's five-star scale.
-stars: 1.75
+stars: 3.5
 status: Finished
 ---
-
-Rating: **3.5/10** (equivalent to 1.75/5).
